@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 200">
+  <!-- Background to match dashboard -->
+  <rect width="400" height="200" fill="#FCE98D"/>
+  
+  <!-- Left Kid (Blue Hair, Red Shirt) -->
+  <g transform="translate(60, 80)">
+    <!-- Body -->
+    <path d="M10,50 Q-5,80 20,80 L50,85 Q60,60 40,40 Z" fill="#E58B7B" />
+    <path d="M10,80 L5,100 L30,100 L35,85" fill="#333" />
+    <!-- Head -->
+    <circle cx="30" cy="30" r="18" fill="#F2C572" /> <!-- Skin -->
+    <path d="M10,25 Q15,5 35,10 Q50,15 45,35" fill="#0077BE" stroke="#0077BE" stroke-width="5" /> <!-- Hair -->
+    <circle cx="25" cy="30" r="2" fill="#333" />
+    <circle cx="38" cy="30" r="2" fill="#333" />
+    <path d="M28,38 Q32,42 36,38" fill="none" stroke="#333" stroke-width="1" />
+  </g>
+
+  <!-- Middle Kid (Pigtails, White Shirt) -->
+  <g transform="translate(160, 60)">
+     <!-- Body -->
+    <path d="M10,50 L50,50 L55,90 L5,90 Z" fill="#FFF" />
+    <path d="M5,90 L0,110 L60,110 L55,90" fill="#0056b3" />
+    <!-- Head -->
+    <circle cx="30" cy="30" r="18" fill="#F2C572" />
+    <circle cx="10" cy="20" r="6" fill="#333" /> <!-- Pigtail L -->
+    <circle cx="50" cy="20" r="6" fill="#333" /> <!-- Pigtail R -->
+    <path d="M12,20 Q30,5 48,20" fill="none" stroke="#333" stroke-width="5" /> <!-- Hair Top -->
+    <circle cx="24" cy="30" r="2" fill="#333" />
+    <circle cx="36" cy="30" r="2" fill="#333" />
+    <path d="M26,38 Q30,44 34,38" fill="none" stroke="#333" stroke-width="1" />
+  </g>
+
+  <!-- Right Kid (Pink Dress, Reading Book) -->
+  <g transform="translate(260, 70)">
+     <!-- Body -->
+    <path d="M10,50 Q5,90 20,100 L50,90 Q55,50 40,40 Z" fill="#FF9999" />
+    <!-- Book -->
+    <path d="M10,70 L40,70 L35,90 L15,90 Z" fill="#FFF" stroke="#DDD" />
+    <!-- Head -->
+    <circle cx="30" cy="30" r="18" fill="#F2C572" />
+    <path d="M10,25 Q30,5 50,25 L50,40 L10,40 Z" fill="#333" /> <!-- Bob Hair -->
+    <circle cx="25" cy="30" r="2" fill="#333" />
+    <circle cx="38" cy="30" r="2" fill="#333" />
+    <path d="M28,38 Q32,42 36,38" fill="none" stroke="#333" stroke-width="1" />
+  </g>
+</svg>

@@ -1,0 +1,277 @@
+/* StudentDashboard.css - ADHD Safe White/Pastel Theme */
+
+/* Import Google Fonts if not already global */
+@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&family=Inter:wght@400;500;600&display=swap');
+
+:root {
+  /* Primary White Foundation */
+  --sd-bg-main: #FFFFFF;
+  --sd-bg-secondary: #FAFAF7;
+  /* Warm Off-White for cards */
+  --sd-bg-tertiary: #F5F6F2;
+  /* Soft Ivory */
+
+  /* Text Colors */
+  --sd-text-heading: #2F2F2F;
+  --sd-text-body: #4A4A4A;
+  --sd-text-muted: #7A7A7A;
+
+  /* Accents */
+  --sd-accent-green: #8FB8A2;
+  --sd-accent-blue: #9BBBD4;
+  --sd-accent-yellow: #F2C572;
+  /* Warm Pastel Amber */
+  --sd-accent-red: #E58B7B;
+  /* Soft Coral */
+
+  /* UI Elements */
+  --sd-border: #E3E5DF;
+  --sd-radius: 24px;
+  --sd-shadow: 0 4px 20px rgba(0, 0, 0, 0.04);
+}
+
+.student-dashboard {
+  background-color: var(--sd-bg-main);
+  min-height: 100vh;
+  padding: 30px 50px;
+  font-family: 'Inter', sans-serif;
+  color: var(--sd-text-body);
+  /* Override global dark mode resets */
+  --bg-primary: #FFFFFF;
+  --text-primary: #2F2F2F;
+}
+
+/* Typography Overrides */
+.student-dashboard h1,
+.student-dashboard h2,
+.student-dashboard h3,
+.card-title,
+.logo-text {
+  font-family: 'Nunito', sans-serif;
+  color: var(--sd-text-heading);
+}
+
+/* Header */
+.student-header {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 30px;
+}
+
+.menu-icon {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  cursor: pointer;
+}
+
+.menu-icon span {
+  height: 4px;
+  border-radius: 4px;
+  background-color: var(--sd-accent-red);
+  width: 28px;
+}
+
+.menu-icon span:nth-child(2) {
+  background-color: var(--sd-accent-blue);
+  width: 20px;
+}
+
+.menu-icon span:nth-child(3) {
+  background-color: var(--sd-accent-yellow);
+  width: 32px;
+}
+
+.logo-text {
+  font-size: 24px;
+  font-weight: 800;
+}
+
+/* Grid Layout */
+.dashboard-grid {
+  display: grid;
+  grid-template-columns: 1fr 340px;
+  /* Main + Sidebar */
+  gap: 40px;
+}
+
+.main-content-area {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+.side-content-area {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+/* Banner */
+.student-banner {
+  background-color: #FFE585;
+  /* Specific brighter yellow form image, or stick to pastel var(--sd-accent-yellow) */
+  background-color: #FDE047;
+  /* Tailwind yellow-300 approx, looks like image */
+  background-color: #FCE98D;
+  /* Closer to screenshot */
+  border-radius: 30px;
+  padding: 40px 60px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: relative;
+  overflow: hidden;
+  height: 200px;
+}
+
+.banner-content h1 {
+  font-size: 48px;
+  font-weight: 800;
+  color: #2D3748;
+  z-index: 2;
+  margin: 0;
+}
+
+.banner-image {
+  height: 135%;
+  /* Increased by 1.5x */
+  position: absolute;
+  right: 40px;
+  top: -30px;
+  bottom: -20px;
+  /* Adjust for larger size */
+  object-fit: contain;
+}
+
+/* Increased Specificity to Override index.css */
+.student-dashboard .card {
+  background-color: #FFFFFF;
+  /* Pure White */
+  border: 1px solid var(--sd-border);
+  border-radius: var(--sd-radius);
+  padding: 30px;
+  box-shadow: var(--sd-shadow);
+  color: var(--sd-text-body);
+}
+
+.student-dashboard .card-title {
+  color: var(--sd-text-heading);
+}
+
+/* Middle Row Layout */
+.middle-row {
+  display: grid;
+  grid-template-columns: 1.3fr 1fr;
+  gap: 30px;
+}
+
+/* Assignments */
+.student-dashboard .assignments-card {
+  display: flex;
+  flex-direction: column;
+}
+
+.student-dashboard .accordion-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-weight: 700;
+  margin-bottom: 15px;
+  cursor: pointer;
+  color: var(--sd-text-heading);
+}
+
+.student-dashboard .assignments-table {
+  width: 100%;
+}
+
+.student-dashboard .assignments-table td {
+  padding: 12px 0;
+  border-bottom: 1px solid var(--sd-border);
+  font-size: 14px;
+  color: var(--sd-text-body);
+}
+
+/* Courses */
+/* .student-dashboard .courses-card inherits .card styles */
+
+/* Calendar Override */
+.student-dashboard .calendar-card {
+  background-color: #FFFFFF;
+  /* Pure White */
+  color: var(--sd-text-body);
+  border: 1px solid var(--sd-border);
+}
+
+.student-dashboard .calendar-header {
+  color: var(--sd-text-heading);
+}
+
+.student-dashboard .calendar-day {
+  color: var(--sd-text-body);
+}
+
+/* Mindmap Override */
+.student-dashboard .mindmap-card {
+  background-color: #FAFAF7;
+  /* Warm Off-White */
+  color: var(--sd-text-heading);
+  border: 1px solid var(--sd-border);
+}
+
+.student-dashboard .mindmap-card h2 {
+  color: var(--sd-text-heading);
+}
+
+/* Buttons Side */
+.side-buttons {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.btn-large {
+  width: 100%;
+  padding: 16px;
+  border-radius: 16px;
+  border: none;
+  color: white;
+  font-weight: 700;
+  font-size: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  cursor: pointer;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  transition: transform 0.2s;
+}
+
+.btn-large:hover {
+  transform: translateY(-2px);
+  opacity: 0.95;
+}
+
+.btn-summarize {
+  background-color: var(--sd-accent-red);
+}
+
+/* Coral */
+.btn-join {
+  background-color: var(--sd-accent-green);
+}
+
+/* Sage */
+
+/* Responsive */
+@media (max-width: 1100px) {
+  .dashboard-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .middle-row {
+    grid-template-columns: 1fr;
+  }
+}
